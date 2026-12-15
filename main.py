@@ -54,6 +54,8 @@ def audit(line: str) -> list[str]:
         problems.append("end with a full stop, not a plea")
     if not 12 <= len(line.split()) <= 22:
         problems.append("believable in one breath, funny in the same one")
+    if "spent nine minutes" not in line:
+        problems.append("the wasted nine minutes are the believable sting")
     return problems
 
 
